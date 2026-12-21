@@ -30,6 +30,16 @@ export const Blog = () => {
   // Static list of posts - update this array when adding new HTML files to /public/blog/
   const posts: BlogPost[] = [
     {
+      id: '2',
+      title: 'ChatGPT Business Hub: How to Claim Your Business in ChatGPT',
+      slug: 'chatgpt-business-hub',
+      date: '2026-12-20',
+      category: 'Strategy',
+      excerpt: 'Your customers now ask ChatGPT. Claim your business profile in Business Hub, keep it current, and see mentions, clicks and discovery topics.',
+      readTime: '6 min read',
+      image: 'https://picsum.photos/seed/chatgpt-business-hub/800/400'
+    },
+    {
       id: '1',
       title: 'The Future of Business Automation',
       slug: 'future-of-automation',
